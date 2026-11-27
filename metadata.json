@@ -1,0 +1,6 @@
+{
+  "name": "PIZZA LAB — Pizzaria Artesanal",
+  "description": "Carrossel interativo em plataforma giratória de madeira com seis pizzas artesanais assadas no forno a lenha da PIZZA LAB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
